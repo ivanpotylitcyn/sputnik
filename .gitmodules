@@ -1,0 +1,6 @@
+[submodule "sputnik-3d"]
+	path = sputnik-3d
+	url = git@github.com:ivanpotylitcyn/sputnik-3d.git
+[submodule "ant-doc"]
+	path = ant-doc
+	url = git@github.com:ant-lab-ru/ant-doc.git
